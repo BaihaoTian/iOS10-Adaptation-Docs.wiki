@@ -2,7 +2,7 @@
 
 **This doc's copyright is own by Hangzhou QIangqu Technology Co. Ltd.**
 
-[iOS10新特性]()
+[iOS10新特性](https://github.com/BaihaoTian/iOS10-Adaptation-Docs/wiki/iOS10%E6%96%B0%E7%89%B9%E6%80%A7)
 
 [iOS10-NotificationShare]()
 
