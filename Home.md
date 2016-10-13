@@ -6,5 +6,5 @@
 
 [iOS10-NotificationShare]()
 
-[iOS-10-Q&A]()
+[iOS-10-Q&A](https://github.com/BaihaoTian/iOS10-Adaptation-Docs/wiki/iOS-10-Q&A)
 
